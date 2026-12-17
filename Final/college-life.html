@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Helpful college life advice about budgeting, wellness, time management, and campus resources.">
+    <title>College Life | The Student Handbook</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="container nav-container">
+            <a class="logo" href="index.html">The Student Handbook</a>
+
+            <button class="menu-toggle" aria-label="Open navigation"
+                aria-expanded="false" aria-controls="navigation">
+                ☰
+            </button>
+
+            <nav id="navigation" class="navigation" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="study-tips.html">Study Tips</a>
+                <a href="college-life.html" aria-current="page">College Life</a>
+                <button class="theme-toggle" type="button">🌙 Dark Mode</button>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+
+        <section class="page-heading container">
+            <p class="eyebrow">PAGE THREE · EVERYDAY LIFE</p>
+
+            <h1>Make time for<br><span>life outside class.</span></h1>
+
+            <p>
+                College is about more than grades and assignments. Taking care
+                of yourself, managing your money, and finding balance are also
+                important parts of the experience.
+            </p>
+        </section>
+
+        <section class="container section">
+
+            <div class="section-heading">
+                <p class="eyebrow">THE EVERYDAY ESSENTIALS</p>
+                <h2>Four areas to focus on</h2>
+            </div>
+
+            <div class="life-grid">
+
+                <article class="life-card">
+                    <div class="life-icon" aria-hidden="true">＄</div>
+                    <h3>Manage Your Money</h3>
+
+                    <p>
+                        Creating a budget can help you understand where your
+                        money goes and avoid unnecessary spending.
+                    </p>
+
+                    <ul>
+                        <li>Write down your monthly expenses.</li>
+                        <li>Separate needs from wants.</li>
+                        <li>Look for student discounts.</li>
+                        <li>Save money when you are able.</li>
+                    </ul>
+                </article>
+
+                <article class="life-card">
+                    <div class="life-icon" aria-hidden="true">♡</div>
+                    <h3>Take Care of Yourself</h3>
+
+                    <p>
+                        Your physical and mental well-being matter just as
+                        much as your academic success.
+                    </p>
+
+                    <ul>
+                        <li>Try to get enough sleep.</li>
+                        <li>Eat regular meals and drink water.</li>
+                        <li>Make time to relax.</li>
+                        <li>Reach out when you need support.</li>
+                    </ul>
+                </article>
+
+                <article class="life-card">
+                    <div class="life-icon" aria-hidden="true">◷</div>
+                    <h3>Balance Your Schedule</h3>
+
+                    <p>
+                        Balancing school, work, friends, and personal
+                        responsibilities can be challenging.
+                    </p>
+
+                    <ul>
+                        <li>Set realistic daily goals.</li>
+                        <li>Use a calendar to plan ahead.</li>
+                        <li>Make time for activities you enjoy.</li>
+                        <li>Do not be afraid to say no.</li>
+                    </ul>
+                </article>
+
+                <article class="life-card">
+                    <div class="life-icon" aria-hidden="true">⌂</div>
+                    <h3>Use Campus Resources</h3>
+
+                    <p>
+                        Colleges offer many resources that students may not
+                        know about. Take advantage of the support available.
+                    </p>
+
+                    <ul>
+                        <li>Visit the library and tutoring center.</li>
+                        <li>Talk to an academic advisor.</li>
+                        <li>Explore clubs and campus activities.</li>
+                        <li>Learn about student support services.</li>
+                    </ul>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="resource-section">
+            <div class="container resource-content">
+                <div>
+                    <p class="eyebrow">A HELPFUL REMINDER</p>
+                    <h2>Asking for help is a strength.</h2>
+
+                    <p>
+                        If you are struggling with a class, feeling stressed,
+                        or having trouble managing responsibilities, remember
+                        that you do not have to handle everything alone.
+                        Professors, advisors, counselors, and trusted people
+                        can help you find support.
+                    </p>
+                </div>
+
+                <div class="resource-circle" aria-hidden="true">
+                    YOU<br>GOT<br>THIS!
+                </div>
+            </div>
+        </section>
+
+        <section class="container section">
+            <div class="section-heading">
+                <p class="eyebrow">MAKE A SMALL GOAL</p>
+                <h2>What would you like to focus on this week?</h2>
+                <p>Choose an area you want to improve.</p>
+            </div>
+
+            <div class="goal-box">
+                <div class="goal-buttons" role="group" aria-label="Choose a weekly goal">
+                    <button class="goal-button" type="button" data-goal="Budgeting">
+                        Budgeting
+                    </button>
+
+                    <button class="goal-button" type="button" data-goal="Well-being">
+                        Well-being
+                    </button>
+
+                    <button class="goal-button" type="button" data-goal="Time management">
+                        Time Management
+                    </button>
+
+                    <button class="goal-button" type="button" data-goal="Campus involvement">
+                        Campus Involvement
+                    </button>
+                </div>
+
+                <p id="goal-message" aria-live="polite">
+                    Your selected goal will appear here.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <h3>The Student Handbook</h3>
+            <p>Your guide to making college life more manageable.</p>
+            <p>© <span class="current-year"></span> The Student Handbook</p>
+        </div>
+    </footer>
+
+</body>
+</html>
